@@ -1,0 +1,6 @@
+bin
+include
+lib
+lib64
+audio_cache
+pyvenv.cfg
